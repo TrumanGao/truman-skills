@@ -1,6 +1,6 @@
 ---
 name: blind-spots
-description: Finds things the user has not mentioned and would lose by missing - a window about to close, a duty that starts silently, a party nobody told, a step that must come first - by combining the conversation, the material in the working environment and live sources, then reports only the ones that matter to this user. Works in any domain (health, insurance, moving, jobs, study, contracts, money, projects). Use when the user asks 「我还漏了什么」「有什么没想到的」「还有什么要注意的」「有什么坑」「第一次做 X 要注意什么」「盲点」「查漏补缺」, "what am I missing", "anything I should watch out for", or asks the same in any language; and when the user is settling a plan, a contract or a change of circumstances (moving, changing job or insurance, surgery, travel) and wants it checked for gaps. Not for listing tasks already recorded, and not for how-to questions where the user already knows what to ask.
+description: Finds things the user has not mentioned and would lose by missing - a window about to close, a duty that starts silently, a party nobody told, a step that must come first - by combining the conversation, the material in the working environment and live sources, then reports only the ones that matter to this user. Works in any domain (health, insurance, moving, jobs, study, contracts, money, projects). Use when the user asks 「我还漏了什么」「有什么没想到的」「还有什么要注意的」「有什么坑」「第一次做 X 要注意什么」「盲点」「查漏补缺」, "what am I missing", "anything I should watch out for", or the same in any language; and when the user is settling a plan, a contract or a change of circumstances (moving, changing job or insurance, surgery, travel) and wants it checked for gaps; and when a contract, insurance, benefit or exit document is received, filed or about to be signed, or a bill or pay slip shows a charge or deduction for the first time, even if the user does not ask. Not for listing recorded tasks, or for how-to questions where the user knows what to ask.
 ---
 
 # Blind spots
@@ -23,6 +23,8 @@ What applies to someone is decided by their circumstances, so learn these first,
 
 Get them from the conversation, then from whatever the environment offers: its instruction files say how material is organised; follow them, search file names and contents, and open the originals. Prefer a source document over a note about it, and the newest over older ones.
 
+Read every agreement, policy and benefit document that is in force or ending from start to end; keyword search only finds the files, it does not count as reading them. List each clause that takes effect by date or length of time, work out the date for this user, and check whether it happens without anyone acting. When the check was started by one document arriving, this applies to that document and the ones it changes.
+
 If a missing fact would change the result and cannot be found, ask for it. Otherwise state the assumption and go on. Never assume a choice the user has yet to make; an open choice may itself be the blind spot.
 
 ## 2. Look for candidates
@@ -32,7 +34,7 @@ Read the checklist in `references/` for every domain the situation touches. Chec
 - **What ends, and what starts?** At each change of status or place: what lapses, what must overlap, what duty begins without anyone announcing it?
 - **Who has not been told?** Which parties still act on the old address, insurer, employer, account or plan?
 - **What has to come first?** Queues, approvals, things impossible after access, coverage or presence ends. A notice period or a waiting time is its own item with its own start date, earlier than the event it serves: read every contract in play for one, and leave margin where the wait is an estimate.
-- **What does the signed text say?** Read the clauses that bind the next step, and compare them with what the user plans or is about to declare.
+- **What does the signed text say?** Compare the clauses that bind the next step with what the user plans or is about to declare.
 - **Which plan rests on an unchecked belief?** Look at recorded plans too: wrong date, wrong party, superseded fact.
 - **What collides?** Two plans on one day, or one plan that breaks a condition of another.
 - **What does it cost beyond the visible price**, and what is owed to the user that nobody will volunteer?
@@ -67,7 +69,7 @@ Order by what is hardest to undo, then by how soon the window closes. For each i
 
 End with **Checked and ruled out**: each candidate that took real research and was dropped, one line each, with what was dropped and why it does not apply or does not matter here, and what would make it apply again if that could happen. The work is done, and the user can catch a wrong exclusion. Leave out candidates dropped at a glance; omit the section if there are none.
 
-Say in one line what the check covered and what it could not see. If the environment keeps a record of pending work and its rules allow, record the items there.
+State the coverage in three groups: documents read in full, documents only searched (and for what), documents not opened. If the environment keeps a record of pending work and its rules allow, record the items there.
 
 ## 6. Learn from misses
 

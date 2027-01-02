@@ -9,6 +9,7 @@ Checks, not findings: look each one up for this user, then filter as in step 3.
 **What ends, and on which date**
 - Last day worked, last day employed and last day paid can differ, and each can drive a different deadline.
 - Health, dental, life and commuter benefits: exact last day of each; what replaces it; the window to continue or enrol elsewhere.
+- Benefits and deductions that start automatically after a length of service: the start date, how to opt out, and the last day a change still reaches the final paycheck.
 - Unused leave, bonus, equity, retirement match: paid, forfeited, or dependent on a date just after leaving. Benefit money that was not used as intended.
 - Expense claims: the last day to submit and who approves after departure.
 
