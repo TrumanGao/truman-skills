@@ -25,6 +25,14 @@ Get them from the conversation, then from whatever the environment offers: its i
 
 Read every agreement, policy and benefit document that is in force or ending from start to end; keyword search only finds the files, it does not count as reading them. List each clause that takes effect by date or length of time, work out the date for this user, and check whether it happens without anyone acting. When the check was started by one document arriving, this applies to that document and the ones it changes.
 
+While reading, collect every concept the user has not brought up: a plan, account, benefit, fee, tax, status, procedure or party that a document names. For each, before judging whether it matters:
+
+1. Learn how it works in general, from an official source: how someone gets into it and out of it, what happens by default if they do nothing, what it costs or pays, what it depends on.
+2. Relate it to this user's facts: are they in it, or about to be, and from when; what does their next change (leaving, moving, graduating, switching) do to it?
+3. Take from that what to look for, then return to the documents and records with those questions.
+
+Skipping the first step is how a concept gets dismissed because nothing about it shows up yet.
+
 If a missing fact would change the result and cannot be found, ask for it. Otherwise state the assumption and go on. Never assume a choice the user has yet to make; an open choice may itself be the blind spot.
 
 ## 2. Look for candidates
